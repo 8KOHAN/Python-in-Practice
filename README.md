@@ -1,4 +1,4 @@
-# Python-in-Practice     
+# Python-in-Practice    
 
 ## Project Structure
 ```bash
